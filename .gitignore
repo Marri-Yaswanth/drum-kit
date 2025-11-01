@@ -1,0 +1,8 @@
+.DS_Store
+/.vagrant/
+/.vagrant/*
+/.vagrant.d/
+*.log
+node_modules/
+venv/
+__pycache__/
